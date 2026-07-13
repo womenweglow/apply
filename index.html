@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1B1017">
+<title>womenweglow – Strength & Wellness Coaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Assistant:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Assistant:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
+<style>
+  :root{
+    --bg-dark:#1B1017;
+    --bg-dark-2:#241521;
+    --cream:#FBF7F4;
+    --cream-2:#F4E9F0;
+    --rose:#D98CB3;
+    --rose-deep:#A21D65;
+    --wine:#5C123F;
+    --gold:#C97FA0;
+    --text-dark:#241019;
+    --text-soft:#6B5560;
+    --line:rgba(36,16,25,0.12);
+    --line-light:rgba(251,247,244,0.18);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:var(--bg-dark);height:100%;overscroll-behavior-y:none;}
+  body{
+    background:var(--bg-dark);
+    color:var(--text-dark);
+    font-family:'Montserrat',sans-serif;
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    overscroll-behavior-y:none;
+    min-height:100%;
+  }
+  img{display:block;width:100%;height:100%;object-fit:cover;}
+  a{color:inherit;text-decoration:none;}
+  .eyebrow{
+    font-family:'Assistant',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.28em;
+    font-size:0.72rem;
+    font-weight:600;
+    color:var(--rose-deep);
+  }
+  .eyebrow.on-dark{color:var(--rose);}
+  h1,h2,h3{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    line-height:1.05;
+    letter-spacing:-0.005em;
+  }
+  .subline{
+    display:block;
+    font-family:'Assistant',sans-serif;
+    font-size:0.95rem;
+    font-weight:500;
+    letter-spacing:0.04em;
+    text-transform:none;
+    color:var(--text-soft);
+    margin-top:10px;
+  }
+  .subline.on-dark{color:rgba(251,247,244,0.7);}
+  em{font-style:italic;color:var(--rose-deep);}
+  .on-dark em{color:var(--rose);}
+  .trust-white{color:#fff !important;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+  section{position:relative;}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 40px;
+    background:#1B1017;
+    color:#fff;
+  }
+  header .logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.3rem;
+    font-weight:500;
+    letter-spacing:0.03em;
+    display:flex;align-items:center;
+  }
+  .logo-img{width:auto;height:38px;object-fit:contain;display:block;}
+  header .logo em{color:#fff;}
+  header nav a{
+    font-size:0.72rem;text-transform:uppercase;letter-spacing:0.2em;font-weight:600;
+    padding:12px 24px;border-radius:999px;
+    background:var(--cream);color:var(--text-dark);
+    box-shadow:0 2px 14px rgba(0,0,0,0.18);
+    mix-blend-mode:normal;isolation:isolate;
+    transition:background .3s ease, color .3s ease, transform .3s ease;
+  }
+  header nav a:hover{background:var(--rose-deep);color:#fff;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height:100vh;
+    min-height:-webkit-fill-available;
+    min-height:100dvh;
+    min-height:calc(var(--vh, 1vh) * 100);
+    display:flex;align-items:flex-end;
+    position:relative;
+    background-color:#1B1017;
+    background-image:
+      linear-gradient(180deg, rgba(27,16,23,0.15) 0%, rgba(27,16,23,0.45) 45%, rgba(27,16,23,0.97) 100%),
+      url('images/sunset_wide.jpg');
+    background-size:cover;
+    background-position:center 65%;
+    background-repeat:no-repeat;
+  }
+  .hero-inner{
+    position:relative;z-index:2;color:var(--cream);
+    padding:0 40px 90px;
+    width:100%;
+  }
+  .hero-inner .wrap{padding:0;max-width:1180px;margin:0 auto;}
+  .hero h1{
+    font-size:clamp(2.6rem, 6vw, 5rem);
+    max-width:14ch;
+    color:#fff;
+    margin-top:22px;
+  }
+  .hero-sub{
+    max-width:520px;margin-top:28px;
+    font-size:1.02rem;line-height:1.65;color:rgba(251,247,244,0.85);
+    font-weight:300;
+  }
+  .hero-actions{margin-top:42px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:17px 34px;
+    background:var(--rose-deep);
+    color:#fff;
+    border-radius:999px;
+    font-size:0.72rem;text-transform:uppercase;letter-spacing:0.2em;font-weight:500;
+    border:1px solid var(--rose-deep);
+    transition:all .35s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{background:transparent;color:var(--rose);border-color:var(--rose);}
+  .btn.light{background:transparent;color:var(--text-dark);border-color:var(--text-dark);}
+  .btn.light:hover{background:var(--text-dark);color:var(--cream);}
+  .btn.on-dark.light{color:var(--cream);border-color:rgba(251,247,244,0.5);}
+  .btn.on-dark.light:hover{background:var(--cream);color:var(--text-dark);}
+
+  .scroll-note{font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(251,247,244,0.55);}
+
+  /* ---------- SECTION 2 : PROBLEM ---------- */
+  .problem{
+    background:var(--cream);
+    padding:150px 0 130px;
+  }
+  .problem .grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;
+  }
+  .problem h2{font-size:clamp(2rem,3.4vw,3rem);margin-top:20px;}
+  .tried-list{margin-top:36px;display:flex;flex-direction:column;gap:0;}
+  .tried-list div{
+    padding:20px 0;border-bottom:1px solid var(--line);
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--text-soft);
+  }
+  .problem-copy{font-size:1.05rem;line-height:1.85;color:var(--text-soft);margin-top:8px;}
+  .problem-copy strong{color:var(--text-dark);font-weight:500;}
+
+  /* ---------- BRAND BELIEF ---------- */
+  .belief{background:var(--bg-dark);color:var(--cream);padding:130px 0 70px;text-align:center;}
+  .belief-head h2{font-size:clamp(2rem,4vw,3.2rem);color:#fff;margin-top:16px;}
+  .belief-lines{margin:60px auto 0;max-width:640px;display:flex;flex-direction:column;gap:0;}
+  .belief-lines div{
+    font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:clamp(1.2rem,2.6vw,1.7rem);
+    padding:16px 0;border-top:1px solid rgba(251,247,244,0.15);
+    color:rgba(251,247,244,0.9);
+  }
+  .belief-lines div:last-child{border-bottom:1px solid rgba(251,247,244,0.15);}
+  .belief-close{max-width:600px;margin:50px auto 0;font-size:1.02rem;line-height:1.8;color:rgba(251,247,244,0.75);}
+  .belief .btn{margin-top:40px;display:inline-flex;}
+
+  /* ---------- SECTION 3: BUILT AROUND YOU ---------- */
+  .pillars{background:var(--bg-dark);color:var(--cream);padding:80px 0 150px;}
+  .pillars-head{max-width:640px;}
+  .pillars-head h2{font-size:clamp(2.1rem,4vw,3.4rem);color:#fff;margin-top:20px;}
+  .pillars-head p{margin-top:24px;font-size:1.02rem;line-height:1.8;color:rgba(251,247,244,0.75);}
+  .pillar-grid{
+    margin-top:80px;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line-light);
+    border-top:1px solid var(--line-light);
+  }
+  .pillar{
+    background:var(--bg-dark);
+    padding:0 0 40px;
+    display:flex;flex-direction:column;
+  }
+  .pillar-img{aspect-ratio:3/4;overflow:hidden;}
+  .pillar-img img{transition:transform 1.1s cubic-bezier(.16,1,.3,1);filter:saturate(0.92) brightness(0.94);}
+  .pillar:hover .pillar-img img{transform:scale(1.06);}
+  .pillar-body{padding:30px 30px 0;}
+  .pillar-num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose);font-size:0.95rem;}
+  .pillar h3{font-size:1.5rem;margin-top:14px;color:#fff;text-transform:uppercase;letter-spacing:0.02em;}
+  .pillar p{margin-top:12px;font-size:0.92rem;line-height:1.6;color:rgba(251,247,244,0.68);}
+
+  .pillars-cta{margin-top:70px;text-align:center;}
+
+  /* ---------- METHOD ---------- */
+  .method{background:var(--cream);padding:150px 0;}
+  .method-head{text-align:center;max-width:720px;margin:0 auto;}
+  .method-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-top:20px;}
+  .method-head h2 .tm{font-size:0.5em;vertical-align:super;margin-left:0.05em;}
+  .method-head p{margin-top:26px;font-size:1.02rem;line-height:1.8;color:var(--text-soft);}
+  .method-rows{margin-top:90px;display:flex;flex-direction:column;}
+  .method-row{
+    display:grid;grid-template-columns:1.3fr 0.9fr;
+    align-items:center;gap:60px;
+    padding:56px 0;
+    border-top:1px solid var(--line);
+  }
+  .method-row .method-img{order:1;}
+  .method-row .method-text{order:2;}
+  .method-row:last-child{border-bottom:1px solid var(--line);}
+  .method-text h3{
+    font-family:'Cormorant Garamond',serif;font-weight:500;
+    font-size:3.4rem;color:var(--rose-deep);line-height:1;
+    text-transform:uppercase;letter-spacing:0.01em;
+  }
+  .method-text .tag{
+    display:block;margin-top:16px;
+    font-family:'Assistant',sans-serif;font-size:0.78rem;font-weight:700;
+    text-transform:uppercase;letter-spacing:0.22em;color:var(--gold);
+  }
+  .method-text p{margin-top:16px;color:var(--text-soft);line-height:1.75;font-size:0.98rem;max-width:44ch;}
+  .method-img{aspect-ratio:4/3;border-radius:4px;overflow:hidden;}
+  .method-img-tall{aspect-ratio:3/4;}
+  .method-row:nth-child(odd){grid-template-columns:0.9fr 1.3fr;}
+  .method-row:nth-child(odd) .method-img{order:2;}
+  .method-row:nth-child(odd) .method-text{order:1;}
+  .method-row:nth-child(even){grid-template-columns:1.3fr 0.9fr;}
+
+  /* ---------- FIT / NOT FOR ---------- */
+  .fit-section{background:var(--wine);color:var(--cream);padding:140px 0;}
+  .fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;}
+  .fit-col{padding:0 60px;}
+  .fit-col:first-child{border-right:1px solid rgba(251,247,244,0.18);}
+  .fit-col .eyebrow{color:var(--rose);}
+  .fit-col h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.8rem;margin-top:16px;font-weight:400;}
+  .fit-list{margin-top:36px;display:flex;flex-direction:column;gap:22px;}
+  .fit-list li{list-style:none;display:flex;gap:16px;font-size:1.02rem;line-height:1.5;color:rgba(251,247,244,0.9);}
+  .mark{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;flex-shrink:0;color:var(--rose);}
+  .fit-col.no .mark{color:rgba(251,247,244,0.4);}
+  .fit-note{margin-top:44px;padding-top:32px;border-top:1px solid rgba(251,247,244,0.18);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;line-height:1.5;color:var(--cream);}
+
+  /* ---------- GALLERY / RESULTS ---------- */
+  .results{background:var(--cream);padding:150px 0 130px;}
+  .results-head{max-width:600px;}
+  .results-head h2{font-size:clamp(2.1rem,4vw,3.4rem);margin-top:20px;}
+  .results-head p{margin-top:20px;color:var(--text-soft);font-size:1.02rem;line-height:1.7;}
+  .transform-grid{
+    margin-top:70px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+  }
+  .transform-card{overflow:hidden;border-radius:4px;position:relative;aspect-ratio:4/5;background:var(--cream-2);}
+  .transform-card img{transition:transform .8s cubic-bezier(.16,1,.3,1);object-position:top center;}
+  .transform-card:hover img{transform:scale(1.045);}
+  @media(max-width:900px){ .transform-grid{grid-template-columns:repeat(2,1fr);} }
+  .results-proof{margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;}
+  .proof-item{padding-top:26px;border-top:1px solid var(--line);}
+  .proof-item .num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose-deep);}
+  .proof-item p{margin-top:10px;font-size:0.95rem;color:var(--text-soft);line-height:1.6;}
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials{background:var(--cream);padding:150px 0 130px;}
+  .testi-head{max-width:600px;}
+  .testi-head h2{font-size:clamp(2.1rem,4vw,3.4rem);margin-top:20px;}
+  .testi-grid{
+    margin-top:70px;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:28px;
+  }
+  .testi-card{
+    background:var(--cream-2);display:flex;flex-direction:column;
+    border-radius:2px;overflow:hidden;
+  }
+  .testi-name{padding:30px 32px 0;}
+  .testi-name span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--rose-deep);}
+  .testi-quote{padding:14px 32px 32px;flex:1;}
+  .testi-quote p{font-family:'Cormorant Garamond',serif;font-size:1.28rem;line-height:1.55;color:var(--text-dark);}
+  .testi-meta{
+    background:var(--rose-deep);color:#fff;padding:15px 32px;
+    font-family:'Assistant',sans-serif;font-size:0.7rem;letter-spacing:0.12em;
+    text-transform:uppercase;font-weight:600;
+  }
+
+  /* ---------- CASE STUDIES / JOURNEYS ---------- */
+  .journeys{background:var(--bg-dark-2);color:var(--cream);padding:150px 0;}
+  .journeys-head{max-width:640px;}
+  .journeys-head h2{font-size:clamp(2.1rem,4vw,3.4rem);color:#fff;margin-top:20px;}
+  .journey{
+    display:grid;grid-template-columns:0.85fr 1.15fr;gap:70px;align-items:center;
+    padding:70px 0;border-top:1px solid rgba(251,247,244,0.15);
+  }
+  .journeys .journey:first-of-type{margin-top:70px;}
+  .journey-img{aspect-ratio:4/5;overflow:hidden;border-radius:4px;}
+  .journey-body .eyebrow{color:var(--rose);}
+  .journey-body h3{font-size:2.1rem;margin-top:14px;color:#fff;}
+  .journey-stat{
+    margin-top:16px;display:inline-block;font-family:'Assistant',sans-serif;
+    font-size:clamp(0.6rem, 2.6vw, 0.76rem);letter-spacing:0.02em;color:var(--bg-dark-2);text-transform:uppercase;
+    font-weight:700;background:var(--rose);padding:10px 20px;border-radius:30px;
+    line-height:1.4;white-space:nowrap;max-width:100%;
+  }
+  .journey-body p{margin-top:20px;color:rgba(251,247,244,0.78);line-height:1.8;font-size:1rem;max-width:48ch;}
+  .journey-mini-grid{margin-top:22px;display:flex;gap:10px;max-width:340px;}
+  .journey-mini{flex:1;aspect-ratio:4/5;border-radius:3px;overflow:hidden;opacity:0.92;transition:opacity .3s ease, transform .3s ease;}
+  .journey-mini:hover{opacity:1;transform:translateY(-3px);}
+  .journey-quote{
+    margin-top:26px;padding:20px 26px;background:rgba(251,247,244,0.06);
+    border-left:2px solid var(--rose);font-family:'Cormorant Garamond',serif;
+    font-style:italic;font-size:1.15rem;line-height:1.55;color:var(--cream);
+  }
+  .journey:nth-child(even){grid-template-columns:1.15fr 0.85fr;}
+  .journey:nth-child(even) .journey-img{order:2;}
+
+  /* ---------- ABOUT ---------- */
+  .about{background:var(--bg-dark-2);color:var(--cream);padding:150px 0 90px;}
+  .about-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:90px;align-items:center;}
+  .about-frame{
+    aspect-ratio:4/5;
+    border:1px solid rgba(251,247,244,0.25);
+    padding:18px;
+  }
+  .about-frame-inner{
+    width:100%;height:100%;
+    background:linear-gradient(160deg, var(--wine), #26081A);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;overflow:hidden;
+  }
+  .about-frame-inner img{position:absolute;inset:0;opacity:1;object-position:top center;}
+  .about-monogram{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:5rem;color:rgba(251,247,244,0.9);position:relative;z-index:2;}
+  .about-copy .eyebrow{color:var(--rose);}
+  .about-copy h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-top:18px;color:#fff;}
+  .about-copy p{margin-top:22px;font-size:1.02rem;line-height:1.85;color:rgba(251,247,244,0.78);max-width:52ch;}
+  .about-sign{margin-top:34px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--rose);}
+
+  /* ---------- FINAL CTA ---------- */
+  .final{
+    position:relative;min-height:60vh;min-height:60dvh;display:flex;align-items:center;
+    color:#fff;overflow:hidden;
+    padding:100px 0;
+    background-color:#1B1017;
+    background-image:
+      radial-gradient(ellipse at center, rgba(27,16,23,0.55) 0%, rgba(27,16,23,0.94) 78%),
+      url('images/feet_sunset.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+  }
+  .final-inner{position:relative;z-index:2;text-align:center;width:100%;}
+  .final h2{font-size:clamp(2.4rem,6vw,4.6rem);max-width:16ch;margin:20px auto 0;color:#fff;}
+  .final p{max-width:480px;margin:26px auto 0;color:rgba(251,247,244,0.78);line-height:1.75;font-size:1.02rem;}
+  .final .btn{margin-top:44px;}
+
+  footer{
+    background:var(--bg-dark);color:rgba(251,247,244,0.5);
+    padding:36px 0;border-top:1px solid rgba(251,247,244,0.12);
+    text-align:center;font-size:0.75rem;letter-spacing:0.05em;
+  }
+  footer em{font-family:'Cormorant Garamond',serif;color:rgba(251,247,244,0.7);}
+
+  /* sticky CTA mobile */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:90;
+    display:none;
+    padding:14px 20px;background:var(--bg-dark);
+    border-top:1px solid rgba(251,247,244,0.15);
+  }
+  .sticky-cta .btn{width:100%;justify-content:center;}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease, transform .9s cubic-bezier(.16,1,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media(max-width:900px){
+    .wrap{padding:0 24px;}
+    header{padding:20px 24px;}
+    header nav{display:none;}
+    .problem .grid{grid-template-columns:1fr;gap:40px;}
+    .pillar-grid{grid-template-columns:repeat(2,1fr);}
+    .method-row, .method-row:nth-child(even), .method-row:nth-child(odd){
+      display:flex !important;flex-direction:column !important;gap:0 !important;
+    }
+    .method-row .method-img{order:1 !important;width:100%;}
+    .method-row .method-text{order:2 !important;margin-top:20px;width:100%;}
+    .method-text h3{font-size:2.4rem;}
+    .fit-grid{grid-template-columns:1fr;}
+    .fit-col{padding:50px 0;}
+    .fit-col:first-child{border-right:none;border-bottom:1px solid rgba(251,247,244,0.18);}
+    .about-grid{grid-template-columns:1fr;gap:44px;}
+    .transform-grid{grid-template-columns:repeat(2,1fr);}
+    .results-proof{grid-template-columns:1fr;gap:24px;}
+    .journey, .journey:nth-child(even){grid-template-columns:1fr !important;gap:26px;}
+    .journey:nth-child(even) .journey-img{order:0 !important;}
+    .sticky-cta{display:block;}
+    body{padding-bottom:70px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">womenweglow</a>
+  <nav><a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener">Apply for Coaching</a></nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="wrap">
+      <span class="eyebrow on-dark">Strength &amp; Wellness Coaching for Women</span>
+      <h1>Build a body and mind you <em class="trust-white">trust</em>.</h1>
+      <p class="hero-sub">Women's strength and wellness coaching that helps you build a body and mind you trust – through strength training, recovery, nutrition and sustainable habits, so you can live with greater confidence, resilience and freedom.</p>
+      <div class="hero-actions">
+        <a href="https://form.typeform.com/to/fdoIPbKl" class="btn" target="_blank" rel="noopener">Apply for Coaching</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <span class="eyebrow">You've probably tried harder</span>
+        <h2>More workouts.<br>More restriction.<br>More promises that <em>"this time will be different."</em><span class="subline">Lasting change isn't built from pushing harder.</span></h2>
+      </div>
+      <div class="reveal">
+        <p class="problem-copy">But lasting change doesn't come from constantly pushing yourself harder. It comes from <strong>understanding your body</strong>, creating the right structure, and building habits you can actually maintain.</p>
+        <p class="problem-copy" style="margin-top:20px;">At womenweglow, we believe training should support your life – not consume it.</p>
+        <div class="tried-list">
+          <div>Progress without punishment.</div>
+          <div>Strength without burnout.</div>
+          <div>Build strength. Build self-trust.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND BELIEF -->
+<section class="belief">
+  <div class="wrap">
+    <div class="belief-head reveal">
+      <span class="eyebrow on-dark">Our core belief</span>
+      <h2>A body you trust <em>changes everything.</em></h2>
+    </div>
+    <div class="belief-lines reveal">
+      <div>You trust yourself in the gym.</div>
+      <div>You trust yourself around food.</div>
+      <div>You trust yourself as your body changes.</div>
+      <div>You trust yourself when life gets busy.</div>
+      <div>You trust yourself to keep promises.</div>
+      <div>You trust yourself to handle challenges.</div>
+    </div>
+    <p class="belief-close reveal">Every woman deserves to know what she's capable of. We believe that starts by building a body and mind she can trust. A woman's relationship with herself changes when she learns she can rely on herself. womenweglow helps women build strong, healthy bodies that become the foundation for greater resilience, self-trust and a life they feel truly capable of living.</p>
+    <a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn on-dark light reveal">Apply for Coaching</a>
+  </div>
+</section>
+
+<!-- BUILT AROUND YOU -->
+<section class="pillars">
+  <div class="wrap">
+    <div class="pillars-head reveal">
+      <span class="eyebrow on-dark">Coaching built around you</span>
+      <h2>Because your life isn't identical to <em>anyone else's.</em><span class="subline on-dark">A plan built around your goals, schedule and body.</span></h2>
+      <p>Your goals. Your schedule. Your experience. Your challenges. Your body. Your coaching should reflect that – together, we build a plan around <strong>what actually fits your life</strong>. So you can actually start living the way you know you're meant to, and feel the way you know you deserve.</p>
+    </div>
+    <div class="pillar-grid">
+      <div class="pillar reveal">
+        <div class="pillar-img"><img src="images/black_cube.jpg" alt="Strength training"></div>
+        <div class="pillar-body">
+          <span class="pillar-num">01</span>
+          <h3>Strength Training</h3>
+          <p>Progressive training designed to help you build muscle, improve body composition and develop physical confidence.</p>
+        </div>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar-img"><img src="images/nutrition_dark.jpg" alt="Nutrition"></div>
+        <div class="pillar-body">
+          <span class="pillar-num">02</span>
+          <h3>Nutrition</h3>
+          <p>A sustainable approach to food that supports your goals without restriction, guilt or obsession.</p>
+        </div>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar-img"><img src="images/pink_pigeon.jpg" alt="Recovery"></div>
+        <div class="pillar-body">
+          <span class="pillar-num">03</span>
+          <h3>Recovery</h3>
+          <p>Movement, mobility and recovery strategies that allow your body to adapt and continue progressing.</p>
+        </div>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar-img"><img src="images/editorial_dark.jpg" alt="Habits"></div>
+        <div class="pillar-body">
+          <span class="pillar-num">04</span>
+          <h3>Habits</h3>
+          <p>The structure and support needed to create consistency – even when life gets busy.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pillars-cta reveal"><a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn on-dark light">Apply for Coaching</a></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method">
+  <div class="wrap">
+    <div class="method-head reveal">
+      <span class="eyebrow">A complete approach</span>
+      <h2>The Lift &amp; Flow Method<span class="tm">™</span><span class="subline">A stronger body. A more confident life.</span></h2>
+      <p>Most approaches focus on one thing: train harder, eat less, do more. But your body doesn't change through one isolated action – it changes when <strong>everything works together</strong>.</p>
+    </div>
+    <div class="method-rows">
+      <div class="method-row reveal">
+        <div class="method-img"><img src="images/lift_new.jpg" alt="Lift"></div>
+        <div class="method-text">
+          <h3>Lift</h3>
+          <span class="tag">Build Strength</span>
+          <p>Progressive resistance training to develop muscle, capability and resilience.</p>
+        </div>
+      </div>
+      <div class="method-row reveal">
+        <div class="method-img"><img src="images/flow_new.jpg" alt="Flow"></div>
+        <div class="method-text">
+          <h3>Flow</h3>
+          <span class="tag">Support Recovery</span>
+          <p>Mobility, movement quality and recovery practices that allow your body to adapt.</p>
+        </div>
+      </div>
+      <div class="method-row reveal">
+        <div class="method-img"><img src="images/nourish_new.jpg" alt="Nourish"></div>
+        <div class="method-text">
+          <h3>Nourish</h3>
+          <span class="tag">Fuel Your Body</span>
+          <p>Simple nutrition strategies that support your goals and your lifestyle.</p>
+        </div>
+      </div>
+      <div class="method-row reveal">
+        <div class="method-img"><img src="images/journal_gratitude.jpg" alt="Sustain"></div>
+        <div class="method-text">
+          <h3>Sustain</h3>
+          <span class="tag">Create Habits</span>
+          <p>The routines and systems that make progress last.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT / NOT FOR -->
+<section class="fit-section">
+  <div class="wrap">
+    <div class="fit-grid">
+      <div class="fit-col yes reveal">
+        <span class="eyebrow">This is for you</span>
+        <h3>The woman who...</h3>
+        <ul class="fit-list">
+          <li><span class="mark">✓</span> Wants to feel strong and confident in her body.</li>
+          <li><span class="mark">✓</span> Is ready to stop starting over.</li>
+          <li><span class="mark">✓</span> Wants structure without obsession.</li>
+          <li><span class="mark">✓</span> Values her health and future self.</li>
+          <li><span class="mark">✓</span> Wants results that fit into real life.</li>
+          <li><span class="mark">✓</span> Knows she is capable of more but needs the right support.</li>
+        </ul>
+      </div>
+      <div class="fit-col no reveal">
+        <span class="eyebrow">This isn't for you</span>
+        <h3>If you're looking for...</h3>
+        <ul class="fit-list">
+          <li><span class="mark">✗</span> Quick fixes.</li>
+          <li><span class="mark">✗</span> Extreme diets.</li>
+          <li><span class="mark">✗</span> Punishment-based training.</li>
+          <li><span class="mark">✗</span> A 6-week transformation challenge.</li>
+          <li><span class="mark">✗</span> A plan that ignores the reality of your life.</li>
+        </ul>
+        <div class="fit-note">womenweglow is about building something sustainable – a body you trust, habits you can maintain, <strong>confidence you build through action</strong>.</div>
+        <a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn on-dark light" style="margin-top:32px;">Apply for Coaching</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="testi-head reveal">
+      <span class="eyebrow">In their words</span>
+      <h2>Client stories.<span class="subline">Straight from the women we've coached.</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Becky says</span></div>
+        <div class="testi-quote"><p>"I felt lost in the gym and didn't know what I was doing. Now I feel confident in how I train. I never thought I'd run 10km – let alone complete a half marathon. Biggest lesson? Prioritising myself, even when life gets busy."</p></div>
+        <div class="testi-meta">Becky, 30 – Marketing Manager</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Lisa says</span></div>
+        <div class="testi-quote"><p>"Rachel has helped me transform my mind, body and wellbeing at a time in my life where my body is changing. She understands the challenges middle-aged women face and created a programme that's realistic and achievable."</p></div>
+        <div class="testi-meta">Lisa, 47 – Education Consultant</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Angel says</span></div>
+        <div class="testi-quote"><p>"All the hard work has paid off and I can't wait to do more. Thank you for the amazing support – not just a coach, as a sister. You're the reason I'm confident about my body."</p></div>
+        <div class="testi-meta">Angel, 35 – Mumma &amp; Healthcare</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Danni says</span></div>
+        <div class="testi-quote"><p>"Disregarding the physical changes, I'm more in love with the fact my mental health is getting better and I feel more like me each and every day. Working with you has been the best investment I've ever made."</p></div>
+        <div class="testi-meta">Danni, 39 – Charity Manager</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Libbie says</span></div>
+        <div class="testi-quote"><p>"Working with you has given me such an insight to what my body can do. My moods have been better, my sleep has been better – I'm not just lifting heavier, I'm getting faster, more powerful, and I feel more confident in my body."</p></div>
+        <div class="testi-meta">Libbie, 24 – Receptionist</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-name"><span>Branwen says</span></div>
+        <div class="testi-quote"><p>"I originally thought it was going to be about changing physically, but my mindset change has been the biggest thing so far! I've now started wearing clothes I would never have considered months ago. Sounds cheesy, but I'm a different person now – and a massive part of that is thanks to you."</p></div>
+        <div class="testi-meta">Branwen, 24 – Translator</div>
+      </div>
+    </div>
+    <div class="pillars-cta reveal"><a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn light">Apply for Coaching</a></div>
+  </div>
+</section>
+
+<!-- CASE STUDIES / JOURNEYS -->
+<section class="journeys">
+  <div class="wrap">
+    <div class="journeys-head reveal">
+      <span class="eyebrow on-dark">Inside the coaching</span>
+      <h2>A closer look at three <em>journeys.</em></h2>
+    </div>
+    <div class="journey reveal">
+      <div class="journey-img"><img src="images/suzy_wedding.jpg" alt="Suzy's elopement day"></div>
+      <div class="journey-body">
+        <span class="eyebrow">16 weeks to "I do"</span>
+        <h3>Suzy</h3>
+        <span class="journey-stat">16 weeks → strapless-dress confident</span>
+        <p>Suzy came to me with a very specific goal and date in mind – she was eloping with her fiancé, and wanted to feel sexy and confident in a strapless dress with just under 16 weeks to get there. She followed the plan 100%: structured training, meticulous macros, building up her steps. By the time she left, she was in full furnace mode – we actually had to turn things down.</p>
+        <div class="journey-quote">"I arrived at our elopement feeling the healthiest, strongest and most confident version of myself in years, and Rachel played a huge part in helping me get there in such a short space of time."</div>
+        <div class="journey-mini-grid">
+          <div class="journey-mini"><img src="images/suzy_ba1.jpg" alt="Suzy before and after"></div>
+          <div class="journey-mini"><img src="images/suzy_ba2.jpg" alt="Suzy before and after"></div>
+        </div>
+      </div>
+    </div>
+    <div class="journey reveal">
+      <div class="journey-img"><img src="images/danni_collage.jpg" alt="Danni's journey"></div>
+      <div class="journey-body">
+        <span class="eyebrow">Learning to trust herself again</span>
+        <h3>Danni</h3>
+        <span class="journey-stat">Autoimmune conditions → lost over 40cm</span>
+        <p>Danni came to me after years of battling multiple autoimmune conditions – she'd even had to re-learn how to walk. Despite everything her body had been through, she was ready to start showing up for herself again. We focused on consistency around training, nutrition and recovery, even through flare-ups and setbacks. Over time, she rebuilt her strength and regained confidence in herself again.</p>
+        <div class="journey-quote">"Rach changed my life last year. She helped me fall in love with exercising again and made me feel strong af! She really is not only a great trainer but just an all round top bird."</div>
+        <div class="journey-mini-grid">
+          <div class="journey-mini"><img src="images/danni_ba1.jpg" alt="Danni before and after"></div>
+          <div class="journey-mini"><img src="images/danni_ba2.jpg" alt="Danni before and after"></div>
+          <div class="journey-mini"><img src="images/danni_ba3.jpg" alt="Danni before and after"></div>
+        </div>
+      </div>
+    </div>
+    <div class="journey reveal">
+      <div class="journey-img"><img src="images/becky_collage.jpg" alt="Becky's journey"></div>
+      <div class="journey-body">
+        <span class="eyebrow">18 months of consistency &amp; structure</span>
+        <h3>Becky</h3>
+        <span class="journey-stat">Park runs → 10km → her first half marathon</span>
+        <p>Becky came to me wanting to build her fitness and confidence in the gym without letting asthma hold her back. That first small step became park runs, then 10km, then her first half marathon. Not only did she change her body – she realised she was capable of far more in all areas of her life.</p>
+        <div class="journey-quote">"I felt lost in the gym and didn't know what I was doing. Now I feel confident in how I train. I never thought I'd run 10km – let alone complete a half marathon. Biggest lesson? Prioritising myself, even when life gets busy."</div>
+        <div class="journey-mini-grid">
+          <div class="journey-mini"><img src="images/becky_ba1.jpg" alt="Becky before and after"></div>
+          <div class="journey-mini"><img src="images/becky_ba2.jpg" alt="Becky before and after"></div>
+          <div class="journey-mini"><img src="images/becky_ba3.jpg" alt="Becky before and after"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results">
+  <div class="wrap">
+    <div class="results-head reveal">
+      <span class="eyebrow">Real women. Real results.</span>
+      <h2>They didn't just change their <em>bodies.</em><span class="subline">Real clients. Real training. Real progress.</span></h2>
+      <p>They built more confidence. More strength. More resilience. A healthier relationship with training and nutrition – and proof that they were capable of more than they believed.</p>
+    </div>
+    <div class="transform-grid reveal">
+      <div class="transform-card"><img src="images/t2.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t_new_blur.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t_blur.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t6.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t9.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/grid6_blur.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t1.jpg" alt="Client transformation"></div>
+      <div class="transform-card"><img src="images/t3.jpg" alt="Client transformation"></div>
+    </div>
+    <div class="results-proof">
+      <div class="proof-item reveal">
+        <span class="num">01</span>
+        <p>Stronger – measurably, in the gym and in daily life.</p>
+      </div>
+      <div class="proof-item reveal">
+        <span class="num">02</span>
+        <p>Calmer around food, without rules running the show.</p>
+      </div>
+      <div class="proof-item reveal">
+        <span class="num">03</span>
+        <p>Consistent – because the plan finally fits their life.</p>
+      </div>
+    </div>
+    <div class="pillars-cta reveal"><a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn light">Apply for Coaching</a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-frame reveal">
+        <div class="about-frame-inner">
+          <img src="images/medball_pose.jpg" alt="Rachel, founder of womenweglow">
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">Meet Rachel</span>
+        <h2>Founder, womenweglow</h2>
+        <p>womenweglow was created from my own experience of learning that more isn't always better. For years, I believed progress came from pushing harder, doing more and being stricter – but real transformation came when I learned how to work with my body, not against it.</p>
+        <p>Now, after years of coaching women through their own journeys, I help women build strength, confidence and habits that last. <strong>A strong body becomes the foundation for everything else</strong> – because the goal isn't just a different body, it's becoming someone you can rely on.</p>
+        <p style="font-style:italic;color:rgba(251,247,244,0.6);margin-top:22px;">Every woman deserves to know what she's capable of. I believe that starts with building a body and mind she can trust.</p>
+        <div class="about-sign">– Rachel</div>
+        <a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn on-dark light" style="margin-top:30px;">Apply for Coaching</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="apply">
+  <div class="final-inner wrap">
+    <span class="eyebrow on-dark">Your next chapter starts here</span>
+    <h2>You don't need another restart. You need the right <em>support.</em></h2>
+    <p>You need the right structure, support and guidance to build something that lasts – a stronger body, a calmer relationship with health, and the confidence that comes from trusting yourself.</p>
+    <a href="https://form.typeform.com/to/fdoIPbKl" class="btn" target="_blank" rel="noopener">Apply for Coaching</a>
+  </div>
+</section>
+
+<footer>
+  <em>womenweglow</em> – strength &amp; wellness coaching · © 2026 womenweglow. All rights reserved.
+</footer>
+
+<div class="sticky-cta">
+  <a href="https://form.typeform.com/to/fdoIPbKl" target="_blank" rel="noopener" class="btn">Start Your Journey</a>
+</div>
+
+<script>
+  function setRealVH(){
+    document.documentElement.style.setProperty('--vh', (window.innerHeight * 0.01) + 'px');
+  }
+  setRealVH();
+  window.addEventListener('resize', setRealVH);
+  window.addEventListener('orientationchange', setRealVH);
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+
+  // header contrast handled via mix-blend-mode:difference already
+</script>
+
+</body>
+</html>
